@@ -224,4 +224,22 @@ public class Main
 	}
 }
 
-11. 
+11. REVERSING THE STRING
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int n =sc.nextInt();
+	    int d;
+	    
+	    while(n != 0){
+	        d = n % 10;
+	        n = n / 10;
+	        System.out.print(d);
+	    }
+	}
+}
+
