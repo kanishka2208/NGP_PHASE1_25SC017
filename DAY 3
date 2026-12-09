@@ -18,3 +18,210 @@ public class Main
 		 }
 	}
 }
+
+2. SWITCH CASE.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		 Scanner sc = new Scanner(System.in);
+		 
+		 int choice = sc.nextInt();
+		 
+		 switch(choice){
+		     
+		     case 1 :
+		         System.out.println("CSE");
+		         break;
+		         
+		     case 2 :
+		         System.out.println("EEE");
+		         break;
+		         
+		      case 3 :
+		          System.out.println("CSBS");
+		          break;
+		          
+		      case 4 :
+		          System.out.println("CS");
+		          break;
+		          
+		      case 5 :
+		          System.out.println("AIML");
+		          break;
+		          
+		      default :
+		          System.out.println("INVALID");
+	
+		 }
+	}
+}
+
+3. SIMPLE CALCULATOR USING SWITCH.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		 Scanner sc = new Scanner(System.in);
+		 
+		 int a = sc.nextInt();
+		 int b = sc.nextInt();
+		 char choice = sc.next().charAt(0);
+		 
+		 switch(choice){
+		     
+		     case '+' :
+		         System.out.println(a + b);
+		         break;
+		         
+		     case '-' :
+		         System.out.println(a - b);
+		         break;
+		          
+		      default :
+		          System.out.println("INVALID");
+	
+		 }
+	}
+}
+
+4. SIMPLE CONTINUOUS USING FOR LOOP
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int s = sc.nextInt();
+	    int e = sc.nextInt();
+	    
+		 for(int i = s ; i <= e ; i++){
+		     System.out.print(i + " ");
+		 }
+	}
+}
+
+5. FINDING FACTORS OF A NUMBER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int N = sc.nextInt();
+	    
+		 for(int i = 1 ; i <= N ; i++){
+		     if(N % i == 0){
+		         System.out.print(i + " ");
+		     }
+		 }
+	}
+}
+
+6. FACTORIAL OF GIVEN NUMBER.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int N = sc.nextInt();
+	    int result = 1;
+	    
+		 for(int i = 1 ; i <= N ; i++){
+		     result *= i;
+		 }
+		 
+		   System.out.println(result);
+	}
+}
+
+
+7. MULTIPLICATION TABLE.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int time = sc.nextInt();
+	    int table = sc.nextInt();
+	    
+		 for(int i = 1 ; i <= time ; i++){
+		      System.out.println(i + "*" + table + "=" + (i * table));
+		 }
+		 
+		  
+	}
+}
+
+8. MULTIPLICATION WITHOUT ' * ' OPERATOR.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int time = sc.nextInt();
+	    int table = sc.nextInt();
+	    int result = 0;
+		 for(int i = 1 ; i <= time ; i++){
+		     result = result + table;
+		      System.out.println(i + "*" + table + "=" + result);
+		 }
+		 
+		  
+	}
+}
+
+9. NO OF DIGITS.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int n =sc.nextInt();
+	    int count = 0;
+	    
+	    while(n != 0){
+	        n = n / 10;
+	        count++;
+	    }
+	    System.out.println(count);
+		 
+	}
+}
+
+10. SUM OF EACH DIGIT.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    
+	    int n =sc.nextInt();
+	    int sum = 0;
+	    int d;
+	    
+	    while(n != 0){
+	        d = n % 10;
+	        sum = sum + d;
+	        n = n / 10;
+	    }
+	    
+	    System.out.println(sum);
+		 
+	}
+}
+
+11. 
