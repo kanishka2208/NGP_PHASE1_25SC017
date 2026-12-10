@@ -1,5 +1,6 @@
-day - 2
-1.using excape sequence
+DAY - 2
+	
+1. USING EXCAPE SEQUENCE
 
 public class Main
 {
@@ -8,7 +9,7 @@ public class Main
 	}
 }
 
-2.unid digit
+2. UNIT DIGIT
 
 import java.util.*;
 public class Main
@@ -25,7 +26,7 @@ public class Main
 	}
 }
 
-3.float input
+3. FLOAT INPUT
 
 import java.util.*;
 public class Main
@@ -42,7 +43,7 @@ public class Main
 	}
 }
 
-4. character input
+4. CHARACTER INPUT
 
 import java.util.*;
 public class Main
@@ -60,7 +61,7 @@ public class Main
 	}
 }
 
-5. check if the number is zero or not
+5. CHECK IF THE NUMBER IS ZERO OR NOT
 
 import java.util.*;
 public class Main
@@ -81,7 +82,7 @@ public class Main
 	}
 }
 
-6. greatest of two numbers
+6. GREATEST OF TWO NUMBERS
 
 import java.util.*;
 public class Main
@@ -102,7 +103,7 @@ public class Main
 	}
 }
 
-7. find the type of number
+7. FIND THE TYPE OF NUMBER
 
 import java.util.*;
 public class Main
@@ -125,8 +126,8 @@ public class Main
 	}
 }
 
-8.  to check the divisible by 3
-
+8. TO CHECK THE DIVISIBLE BY 3
+	
 import java.util.*;
 public class Main
 {
@@ -147,7 +148,7 @@ public class Main
 	}
 }
 
-9.  divisible by 3 and 5
+9.  DIVISIBLE BY 3 AND 5
 
 import java.util.*;
 public class Main
@@ -170,8 +171,8 @@ public class Main
 	}
 }
 
-10. to check the leap year
-
+10. TO CHECK LEAP YEAR
+	
 import java.util.*;
 public class Main
 {
@@ -190,8 +191,8 @@ public class Main
 	}
 }
 
-11.  to find the electricity bill
-
+11. TO FIND THE ELECTRICITY BILL
+	
 import java.util.*;
 public class Main
 {
