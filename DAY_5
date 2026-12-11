@@ -1,1 +1,247 @@
+DAY - 5
+
+1.   HOLLOW SQUARE
+
+    * * * *
+    *     *
+    *     *
+    * * * *
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int r,c;
+		for(r=0 ; r<n ; r++,System.out.println()){
+		    for(c=0 ; c<n; c++){
+		        if(r==0 || r==n-1 || c==0 || c==n-1){
+		            System.out.print("*");
+		        }
+		        else{
+		            System.out.print(" ");
+		        }
+		    }
+		}
+	}
+}
+
+2.  X- SHAPE PATTERN PRINTING
+
+    *
+      *
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int r,c;
+		for(r=0 ; r<n ; r++,System.out.println()){
+		    for(c=0 ; c<n; c++){
+		        if(r==c || r+c==n-1){
+		            System.out.print("*");
+		        }
+		        else{
+		            System.out.print(" ");
+		        }
+		    }
+		}
+	}
+}
+
+3. 
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int r,c;
+		for(r=0 ; r<n ; r++,System.out.println()){
+		    for(c=0 ; c<n; c++){
+		        if((r+c)%2 == 0)
+		            System.out.print("0");
+		        else
+		            System.out.print("1");
+		        
+		    }
+		}
+	}
+}
+
+4. ARRAY CONCEPTS
+
+Data Structures 
+• When memory is allocated continuously, the memory blocks are 
+organized in a systematic manner. 
+• Data from the program is stored in the main memory (RAM). To store 
+and access this data efficiently, it must be arranged in an organized way.  
+• The method of organizing and managing data in memory is called a Data 
+Structure. 
+
+Definition: 
+A Data Structure is a way of organizing, storing, and managing data in memory 
+so that it can be accessed and modified efficiently. 
+
+Array 
+The most basic and widely used data structure is the Array. 
+
+What is an Array? 
+An array is a collection of elements of the same data type stored in 
+contiguous memory locations.
+
+Scalar Variable 
+A scalar variable can store only one value. 
+int n; 
+float f; 
+double x; 
+char ch; 
+Variable Stores 
+n 
+f 
+x 
+One integer 
+One float 
+One double 
+Variable Stores 
+ch 
+Array 
+int a[]=new int[5]; 
+One character 
+Stores 5 integer values using a single variable name.
+
+Advantages of Array 
+1. Stores multiple values using one variable name.  
+2. Memory is allocated continuously.  
+3. Easy access using index values.  
+4. Reduces the number of variables. 
+
+Syntax: 
+datatype arrayname[]=new datatype[];
+
+5. STRING INPUT AND OUTPUT
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		
+		for(int i=0 ; i<n ; i++){
+		    arr[i] = sc.nextInt();
+		}
+		for(int i=0 ; i<n ; i++){
+		    System.out.print(arr[i] + " ");
+		}
+	}
+}
+
+6. SUM OF ARRAY ELEMENTS.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		int sum = 0;
+		
+		for(int i=0 ; i<n ; i++){
+		    arr[i] = sc.nextInt();
+		    sum = sum + arr[i];
+		}
+		System.out.print("total sum of the elements in the array : " + sum);
+	}
+}
+
+7. TO COUNT THE NO OF EVEN AND ODD NUMBERS IN THE ARRAY
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		int odd = 0;
+		int even = 0;
+		for(int i=0 ; i<n ; i++){
+		    arr[i] = sc.nextInt();
+		    if(arr[i] % 2 == 0){
+		        even++;
+		    }
+		    else{
+		        odd++;
+		    }
+		}
+		System.out.println("total even elements : " + even);
+		System.out.println("total odd elements : " + odd);
+		}
+}
+
+8. PRINT ELEMENTS IN THE REVERSE ORDER
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[] = new int [n];
+		for(int i=0 ; i<n ; i++){
+		    arr[i] = sc.nextInt();
+		}
+		System.out.println("elements in the reverse order" );
+		for(int i = n-1 ; i>=0 ; i--){
+		    System.out.print( arr[i] + " ");
+		}
+	}
+}
+
+9. TO CHECK THE WANTED NUMBER %3 %2
+
+10. TO REVERSE THE ARRAY COMPLETELY.
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int arr[]= new int[n];
+		for(int i=0 ; i<n ; i++){
+		    arr[i] = sc.nextInt();
+		}
+		int s = 0;
+		int e = n-1;
+		while(s<e){
+		    int t = arr[s];
+		    arr[s] = arr[e];
+		    arr[e] = arr[t];
+		    s++;
+		    e--;
+		}
+		for(int i=0 ; i<n ; i++){
+		    System.out.print(arr[i] + " ");
+		}
+	}
+}
+
+
+
+
 
