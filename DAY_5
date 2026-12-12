@@ -30,8 +30,12 @@ public class Main
 
 2.  X- SHAPE PATTERN PRINTING
 
-    *
-      *
+    *          *
+      *     *
+         *
+      *     *
+    *          *
+
 import java.util.*;
 public class Main
 {
@@ -53,7 +57,12 @@ public class Main
 	}
 }
 
-3. 
+3.  PRINTING ALTERNATIVE "0" AND "1" IN ROWS AND COLUMNS
+
+    0 1 0 1
+    1 0 1 0
+    0 1 0 1
+    1 0 1 0
 
 import java.util.*;
 public class Main
