@@ -134,7 +134,7 @@ Advantages of Array
 Syntax: 
 datatype arrayname[]=new datatype[];
 
-5. STRING INPUT AND OUTPUT
+5. STRING INPUT AND OUTPUT USING ARRAY.
 
 import java.util.*;
 public class Main
