@@ -108,3 +108,32 @@ public class Main
 	}
 }
 
+7. FIND AREA OF THE PARAMETER USING CONSTRUCTOR.
+
+8. METHOD WITHOUT ARGUMENTS AND RETURN TYPES .
+
+   TO CHECK WHEATHER THE GIVEN NUMBER IS PERFECT SQUARE OR NOT.
+
+import java.util.*;
+public class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int flag = 0;
+        for(int i=0 ; i<n ; i++){
+            if((i*i) == n){
+               flag = 1;
+               System.out.print("not prefect square");
+               break;
+            }
+            
+        }
+        if(flag == 0){
+            System.out.print("not prefect square");
+        }
+    }
+	public static void main(String[] args) {
+	Main obj = new Main();
+	obj.ps();
+	}
+}
