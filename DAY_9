@@ -1,1 +1,110 @@
+1. CONSTRUCTOR IMPLEMENTATION
+
+public class Main
+{
+    Main(){
+        System.out.println("running successfully");
+    }
+	public static void main(String[] args) {
+		System.out.println("i am kanishka v");
+		Main obj = new Main();
+	}
+}
+
+2. DEFAULT CONSTRUCTOR
+
+
+public class Main
+{
+    int data;
+    String name;
+    Main(){
+        System.out.println(data + " " + name);
+    }
+	public static void main(String[] args) {
+	    Main obj = new Main();
+		System.out.println("running successfully");
+	}
+}
+
+3. PARAMETARIZED CONSTRUCTOR.
+
+import java.util.*;
+public class Main
+{
+    int data;
+    String name;
+    Main(int d ,String s){
+        this.data = d;
+        this.name = s;
+        System.out.println(data + " " + name);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int d= sc.nextInt();
+	    String s = sc.nextLine();
+	    Main obj = new Main(d,s);
+		System.out.println("running successfully");
+	}
+}
+
+4. COPY CONSTRUCTOR
+
+5. Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+
+import java.util.*;
+public class Main
+{
+    int length;
+    int breath;
+    Main(int l ,int b){
+        length = l;
+        breath = b;
+    }
+    void display(){
+        System.out.println(length * breath);
+    }
+   
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int l= sc.nextInt();
+	    int b = sc.nextInt();
+	    System.out.println("area of a rectangle");
+	    Main obj = new Main(l,b);
+	    obj.display();
+	    
+	}
+}
+
+6. Calculate Simple Interest
+Question: Initialize principal, rate and time using a constructor.
+
+import java.util.*;
+public class Main
+{
+    float p;
+    float r;
+    float t;
+    Main(float p ,float r, float t){
+        this.p = p;
+        this.r = r;
+        this.t = t;
+    }
+    void display(){
+        float si = (p*r*t)/100;
+        System.out.println(si);
+    }
+   
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    float p = sc.nextInt();
+	    float r = sc.nextInt();
+	    float t = sc.nextInt();
+	    System.out.println("simple interest");
+	    Main obj = new Main(p,r,t);
+	    obj.display();
+	    
+	}
+}
 
