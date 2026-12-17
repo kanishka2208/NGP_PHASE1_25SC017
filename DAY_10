@@ -20,3 +20,92 @@ public class Main
 	}
 }
 
+2. MULTILEVEL INHERITANCE.
+
+class grandfather{
+    void gen1(){
+        System.out.println("diamond");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("silver");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    son s = new son();
+	    s.gen1();
+	    s.gen2();
+	    s.gen3();
+	    System.out.println("inheritance class successfully runed");
+	}
+}
+
+             OR
+
+class grandfather{
+    void gen1(){
+        System.out.println("diamond");
+    }
+}
+class father extends grandfather{
+    void gen2(){
+        System.out.println("gold");
+    }
+}
+class son extends father{
+    void gen3(){
+        System.out.println("silver");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    son s = new son();
+	    System.out.println("SON PROPERTIES");
+	    s.gen1();
+	    s.gen2();
+	    s.gen3();
+	    father f = new father();
+	    System.out.println("FATHER PROPERTIES");
+	    f.gen1();
+	    f.gen2();
+	    
+	}
+}
+
+3. HEIRARCHICAL INHERITANCE.
+
+class father{
+    void fa(){
+        System.out.println("i am father of kanishka and tanishq");
+    }
+}
+class daughter extends father{
+    void da(){
+        System.out.println("i am kanishka ");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("i am tanishq");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    son s = new son();
+	    s.fa();
+	    s.so();
+	    daughter d = new daughter();
+	    d.fa();
+	    d.da();
+	}
+}
