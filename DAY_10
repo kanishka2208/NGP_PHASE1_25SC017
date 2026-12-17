@@ -278,3 +278,34 @@ class Main
     }
 }
 
+9. SUPER KEYWORD.
+
+class A{
+    int a = 22;
+    A(){
+        System.out.println("parent class constructor");
+        System.out.println(a);
+    }
+    void display(){
+        System.out.println("parent class method");
+    }
+}
+class B extends A{
+    int a = 24 ;
+    B(){
+        super();
+        System.out.println("child class constructor");
+        System.out.println(a);
+    }
+    void display(){
+        super.display();
+         System.out.println("child class method");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		B obj = new B();
+		obj.display();
+	}
+}
