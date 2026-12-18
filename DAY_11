@@ -1,1 +1,136 @@
+In Java, a class inside another class is called an Inner Class.
+Normally, we create separate classes to perform different tasks in a Java program. But sometimes, one class is closely related to another class. In that situation, Java allows us to create a class inside another class.
+The class that contains another class is called the Outer Class, and the class declared inside it is called the Inner Class.
+Inner classes are mainly used to:
+Group related classes together.
+Improve code organization.
+Increase data security and encapsulation.
+Access the members of the outer class easily.
+Make programs easier to understand and maintain.
 
+syntax
+
+class Outer {
+
+    class Inner {
+
+        void display() {
+            System.out.println("This is Inner Class");
+        }
+    }
+}
+
+object creation 
+
+Outer obj = new Outer();
+
+Outer.Inner obj1 = obj.new Inner();
+
+obj1.display();
+
+member inner class 
+
+A Member Inner Class is a class that is declared inside another class but outside any method.
+It is also called a non-static nested class.
+
+class College {
+
+    int students = 500;
+
+    class Department {
+
+        void display() {
+            System.out.println("Students: " + students);
+        }
+    }
+
+    public static void main(String[] args) {
+
+        College c = new College();
+
+        College.Department d = c.new Department();
+
+        d.display();
+    }
+}
+
+local inner class 
+
+A Local Inner Class is a class that is declared inside a method or a block of code.
+It can be accessed only within the method or block where it is declared.
+
+class Student {
+
+    void display() {
+
+        class Details {
+
+            void show() {
+                System.out.println("Student Name: Kanishka");
+                System.out.println("Department: CSE");
+            }
+        }
+
+        Details d = new Details();
+
+        d.show();
+    }
+
+    public static void main(String[] args) {
+
+        Student s = new Student();
+
+        s.display();
+    }
+}
+
+anonymous inner class 
+
+An Anonymous Inner Class is an inner class that does not have a name.
+It is used when we need to create a class and its object at the same time, usually for a one-time purpose.
+
+class Animal {
+
+    void sound() {
+        System.out.println("Animal makes sound");
+    }
+}
+
+class Main {
+
+    public static void main(String[] args) {
+
+        Animal a = new Animal() {
+
+            void sound() {
+                System.out.println("Dog barks");
+            }
+        };
+
+        a.sound();
+    }
+}
+
+static nested class 
+
+A Static Nested Class is a class declared inside another class using the static keyword.
+Unlike a normal inner class, it does not require an object of the outer class to create its object.
+
+class College {
+
+    static int students = 500;
+
+    static class Department {
+
+        void display() {
+            System.out.println("Total Students: " + students);
+        }
+    }
+
+    public static void main(String[] args) {
+
+        College.Department d = new College.Department();
+
+        d.display();
+    }
+}
