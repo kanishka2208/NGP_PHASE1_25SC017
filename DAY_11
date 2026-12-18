@@ -450,3 +450,89 @@ class Main {
         sc.close();
     }
 }
+
+ABSTRACTION 
+
+6. SIMPLE SYNTAX PROGRAM.
+
+abstract class vehicle{
+    abstract void start();
+}
+class bike extends vehicle{
+    void start(){
+        System.out.println("self starting");
+    }
+}
+class car extends vehicle{
+    void start(){
+        System.out.println("started with key");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	    bike b = new bike();
+	    b.start();
+	    car c = new car();
+	    c.start();
+	}
+}
+
+the start method should present in both sub classes
+
+INTERFACE 
+
+7. SIMPLE PROGRAM USING INTERFACE
+
+interface photo{
+    void photo();
+}
+interface song{
+    void song();
+}
+class vivo implements photo,song{
+    public void photo(){
+        System.out.println("this photo is good");
+    }
+    public void song(){
+        System.out.println("this song is nice");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo v = new vivo();
+        v.photo();
+        v.song();
+    }
+}
+
+8. An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+
+interface payment{
+    abstract pay();
+}
+class googlepay implements payment{
+    public void pay(double amount){
+        System.out.println("payment ammount : " + amount);
+    }
+}
+class creditcard implements payment {
+    public void pay (double amount){
+        System.out.println("payment ammount : " + amount);
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner
+    }
+} 
