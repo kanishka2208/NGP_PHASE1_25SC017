@@ -580,3 +580,612 @@ true
 []
 0
 true
+
+
+                              VECTOR
+
+
+Syntax
+import java.util.Vector;
+
+Vector<Integer> v = new Vector<Integer>();
+
+1. add()
+Purpose: Adds an element to the Vector.
+
+Syntax:
+v.add(element);
+
+Example:
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Vector<Integer> v = new Vector<>();
+
+        v.add(10);
+        v.add(20);
+        v.add(30);
+
+        System.out.println(v);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+2. addElement()
+Purpose: Adds an element at the end of the Vector. It is a legacy Vector method.
+
+Syntax:
+v.addElement(element);
+
+Example:
+Vector<String> v = new Vector<>();
+
+v.addElement("Apple");
+v.addElement("Mango");
+v.addElement("Orange");
+
+System.out.println(v);
+
+Output:
+[Apple, Mango, Orange]
+
+3. add(int index, E element)
+Purpose: Inserts an element at a specified position.
+
+Syntax:
+v.add(index, element);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+v.add(1, 15);
+
+System.out.println(v);
+
+Output:
+[10, 15, 20, 30]
+
+4. get()
+Purpose: Returns the element present at the specified index.
+
+Syntax:
+v.get(index);
+
+Example:
+Vector<String> v = new Vector<>();
+
+v.add("Java");
+v.add("Python");
+v.add("C++");
+
+System.out.println(v.get(1));
+
+Output:
+Python
+
+5. set()
+Purpose: Replaces an existing element at a specified index.
+
+Syntax:
+v.set(index, element);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+v.set(1, 50);
+
+System.out.println(v);
+
+Output:
+[10, 50, 30]
+
+6. remove()
+Purpose: Removes an element from the Vector.
+
+It has two commonly used forms:
+
+a) Remove by index
+v.remove(1);
+
+b) Remove by object
+v.remove(Integer.valueOf(20));
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+v.remove(1);
+
+System.out.println(v);
+
+Output:
+[10, 30]
+
+7. removeElement()
+Purpose: Removes the first occurrence of the specified element.
+
+Syntax:
+v.removeElement(element);
+
+Example:
+Vector<String> v = new Vector<>();
+
+v.add("Java");
+v.add("Python");
+v.add("C++");
+
+v.removeElement("Python");
+
+System.out.println(v);
+
+Output:
+[Java, C++]
+
+8. size()
+Purpose: Returns the number of elements present in the Vector.
+
+Syntax:
+v.size();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+System.out.println(v.size());
+
+Output:
+3
+
+9. capacity()
+Purpose: Returns the current capacity of the Vector, which is the amount of storage available before it needs to grow.
+
+Syntax:
+v.capacity();
+
+Example:
+Vector<Integer> v = new Vector<>(5);
+
+System.out.println(v.capacity());
+
+v.add(10);
+v.add(20);
+
+System.out.println(v.capacity());
+
+Output:
+5
+5
+
+10. isEmpty()
+Purpose: Checks whether the Vector contains any elements.
+
+Syntax:
+v.isEmpty();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+System.out.println(v.isEmpty());
+
+v.add(10);
+
+System.out.println(v.isEmpty());
+
+Output:
+true
+false
+
+11. contains()
+Purpose: Checks whether a particular element is present in the Vector.
+
+Syntax:
+v.contains(element);
+
+Example:
+Vector<String> v = new Vector<>();
+
+v.add("Java");
+v.add("Python");
+
+System.out.println(v.contains("Java"));
+System.out.println(v.contains("C++"));
+
+Output:
+true
+false
+
+12. indexOf()
+Purpose: Returns the index of the first occurrence of an element.
+
+Syntax:
+v.indexOf(element);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+v.add(20);
+
+System.out.println(v.indexOf(20));
+
+Output:
+1
+
+13. lastIndexOf()
+Purpose: Returns the index of the last occurrence of an element.
+
+Syntax:
+v.lastIndexOf(element);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+v.add(20);
+
+System.out.println(v.lastIndexOf(20));
+
+Output:
+3
+
+14. firstElement()
+Purpose: Returns the first element of the Vector.
+
+Syntax:
+v.firstElement();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+System.out.println(v.firstElement());
+
+Output:
+10
+
+15. lastElement()
+Purpose: Returns the last element of the Vector.
+
+Syntax:
+v.lastElement();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+System.out.println(v.lastElement());
+
+Output:
+30
+
+16. clear()
+Purpose: Removes all elements from the Vector.
+
+Syntax:
+v.clear();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+v.clear();
+
+System.out.println(v);
+
+Output:
+[]
+
+17. removeAllElements()
+Purpose: Removes all elements from the Vector. It is a legacy method.
+
+Syntax:
+v.removeAllElements();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+v.removeAllElements();
+
+System.out.println(v);
+
+Output:
+[]
+
+18. ensureCapacity()
+Purpose: Ensures that the Vector has at least the specified capacity.
+
+Syntax:
+v.ensureCapacity(minCapacity);
+
+Example:
+Vector<Integer> v = new Vector<>(2);
+
+v.ensureCapacity(20);
+
+System.out.println(v.capacity());
+
+Output:
+20
+
+19. trimToSize()
+Purpose: Reduces the capacity of the Vector to match its current number of elements.
+
+Syntax:
+v.trimToSize();
+
+Example:
+Vector<Integer> v = new Vector<>(10);
+
+v.add(10);
+v.add(20);
+
+v.trimToSize();
+
+System.out.println(v.capacity());
+
+Output:
+2
+
+20. setSize()
+Purpose: Changes the number of elements in the Vector.
+
+If the new size is larger, additional elements are filled with null. If smaller, elements at the end are removed.
+
+Syntax:
+v.setSize(newSize);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+
+v.setSize(4);
+
+System.out.println(v);
+
+Output:
+[10, 20, null, null]
+
+21. toArray()
+Purpose: Converts the Vector into an array.
+
+Syntax:
+v.toArray();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+Object[] arr = v.toArray();
+
+System.out.println(Arrays.toString(arr));
+
+Output:
+[10, 20, 30]
+
+22. clone()
+Purpose: Creates a shallow copy of the Vector.
+
+Syntax:
+v.clone();
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+
+Vector<Integer> v2 = (Vector<Integer>) v.clone();
+
+System.out.println(v2);
+
+Output:
+[10, 20]
+
+23. containsAll()
+Purpose: Checks whether all elements of another collection are present in the Vector.
+
+Syntax:
+v.containsAll(collection);
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+Vector<Integer> v2 = new Vector<>();
+
+v2.add(10);
+v2.add(20);
+
+System.out.println(v.containsAll(v2));
+
+Output:
+true
+
+24. addAll()
+Purpose: Adds all elements from another collection to the Vector.
+
+Syntax:
+v.addAll(collection);
+
+Example:
+Vector<Integer> v1 = new Vector<>();
+v1.add(10);
+v1.add(20);
+
+Vector<Integer> v2 = new Vector<>();
+v2.add(30);
+v2.add(40);
+
+v1.addAll(v2);
+
+System.out.println(v1);
+
+Output:
+[10, 20, 30, 40]
+
+25. removeAll()
+Purpose: Removes all elements that are also present in another collection.
+
+Syntax:
+v.removeAll(collection);
+
+Example:
+Vector<Integer> v1 = new Vector<>();
+v1.add(10);
+v1.add(20);
+v1.add(30);
+
+Vector<Integer> v2 = new Vector<>();
+v2.add(20);
+v2.add(30);
+
+v1.removeAll(v2);
+
+System.out.println(v1);
+
+Output:
+[10]
+
+26. retainAll()
+Purpose: Keeps only the elements that are also present in another collection.
+
+Syntax:
+v.retainAll(collection);
+
+Example:
+Vector<Integer> v1 = new Vector<>();
+v1.add(10);
+v1.add(20);
+v1.add(30);
+
+Vector<Integer> v2 = new Vector<>();
+v2.add(20);
+v2.add(30);
+
+v1.retainAll(v2);
+
+System.out.println(v1);
+
+Output:
+[20, 30]
+
+27. elements()
+Purpose: Returns an Enumeration to access the Vector elements one by one.
+
+Syntax:
+Enumeration<E> e = v.elements();
+
+Example:
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Vector<Integer> v = new Vector<>();
+
+        v.add(10);
+        v.add(20);
+        v.add(30);
+
+        Enumeration<Integer> e = v.elements();
+
+        while (e.hasMoreElements()) {
+            System.out.println(e.nextElement());
+        }
+    }
+}
+
+Output:
+10
+20
+30
+
+28. iterator()
+Purpose: Returns an Iterator to traverse the Vector elements.
+
+Example:
+Vector<String> v = new Vector<>();
+
+v.add("Java");
+v.add("Python");
+v.add("C++");
+
+Iterator<String> it = v.iterator();
+
+while (it.hasNext()) {
+    System.out.println(it.next());
+}
+
+Output:
+Java
+Python
+C++
+
+29. listIterator()
+Purpose: Returns a ListIterator that allows traversal in both forward and backward directions.
+
+Example:
+Vector<Integer> v = new Vector<>();
+
+v.add(10);
+v.add(20);
+v.add(30);
+
+ListIterator<Integer> it = v.listIterator();
+
+while (it.hasNext()) {
+    System.out.println(it.next());
+}
+
+while (it.hasPrevious()) {
+    System.out.println(it.previous());
+}
+
+Output:
+10
+20
+30
+30
+20
+10
