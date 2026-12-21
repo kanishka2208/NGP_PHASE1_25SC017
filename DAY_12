@@ -1,1 +1,123 @@
+1. ARRAY LIST
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+         ArrayList obj = new ArrayList();
+         obj.add(17);
+         obj.add(44.6);
+         obj.add('V');
+         obj.add("kani");
+         System.out.println("elements in the arraylist :" + obj);
+    }
+}
+
+OUTPUT:
+
+elements in the arraylist :[17, 44.6, V, kani]
+
+
+2. ARRAY LIST GETTING INPUT FROM THE USER AT RUN TIME.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+         ArrayList obj = new ArrayList();
+         int n = sc.nextInt();
+         for(int i=0 ; i<n ; i++){
+             obj.add(sc.nextInt());
+         }
+         System.out.println("elements in the arraylist :" + obj);
+    }
+}
+
+OUTPUT:
+
+4
+05 25 22 24
+elements in the arraylist :[5, 25, 22, 24]
+
+3. GET METHOD IN ARRAYLIST
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+         ArrayList obj = new ArrayList();
+         int n = sc.nextInt();
+         for(int i=0 ; i<n ; i++){
+             obj.add(sc.nextInt());
+         }
+         System.out.println("elements in the arraylist :" + obj);
+         obj.add(sc.nextInt(),sc.nextInt());
+         System.out.println("updated elements :" + obj);
+         System.out.println(obj.get(4));
+    }
+}
+
+OUTPUT:
+
+5
+10 20 30 40 50
+elements in the arraylist :[10, 20, 30, 40, 50]
+2 60
+updated elements :[10, 20, 60, 30, 40, 50]
+40
+4. SET() AND REMOVE() METHOD IN ARRAYLIST.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+         ArrayList obj = new ArrayList();
+         int n = sc.nextInt();
+         for(int i=0 ; i<n ; i++){
+             obj.add(sc.nextInt());
+         }
+         System.out.println("elements in the arraylist :" + obj);
+         obj.set(2,65);
+         System.out.println(obj);
+         obj.remove(4);
+         System.out.println(obj);
+    }
+}
+
+OUTPUT:
+
+5
+10 20 30 40 50 30
+elements in the arraylist :[10, 20, 30, 40, 30]
+[10, 20, 65, 40, 30]
+[10, 20, 65, 40]
+
+5.remove(Integer.valueOf() AND SIZE() METHOD.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+         ArrayList obj = new ArrayList();
+         int n = sc.nextInt();
+         for(int i=0 ; i<n ; i++){
+             obj.add(sc.nextInt());
+         }
+         System.out.println("elements in the arraylist :" + obj);
+         obj.set(2,65);
+         System.out.println(obj);
+         obj.remove(Integer.valueOf(65));
+         System.out.println(obj);
+         System.out.println("size of array list: " + obj.size());
+    }
+}
+
+OUTPUT:
+
+5
+10 20 30 40 50 
+elements in the arraylist :[10, 20, 30, 40, 50]
+[10, 20, 65, 40, 50]
+[10, 20, 40, 50]
+size of array list: 4
+
 
