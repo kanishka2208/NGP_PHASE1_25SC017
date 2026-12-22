@@ -485,68 +485,69 @@ public class Main
 		t.add(30);
 		t.add(10);
 		t.add(20);
-		System.out.println(t);
+		System.out.println("T ELEMENTS: " + t);
 		t.remove(10);
-		System.out.println(t);
-		System.out.println(t.contains(20));
-		System.out.println(t.size());
-		System.out.println(t.isEmpty());
+		System.out.println("T ELEMENTS AFTER REMOVING 10:" + t);
+		System.out.println("T CONTAINS 20 ? " + t.contains(20));
+		System.out.println("SIZE OF T: " + t.size());
+		System.out.println("T IS EMPTY OR NOR? " + t.isEmpty());
 		t.clear();
-		System.out.println(t);
+		System.out.println("AFTER CLEAR: " + t);
 		t.add(10);
 		t.add(20);
-		System.out.println(t);
+		System.out.println("T AFTER ADDING 10 ,20 : "+ t);
 		TreeSet<Integer> t2 = new TreeSet<>();
 		t2.add(20);
 		t2.add(30);
-		System.out.println(t2);
+		System.out.println("T2 ELEMENTS: "+ t2);
 		t.addAll(t2);
-		System.out.println(t);
+		System.out.println("AFTER ADDING T AND T2: " + t);
 		t.removeAll(t2);
-		System.out.println(t);
+		System.out.println("AFTER REMOVING T2 FROM T: " + t);
 		t.add(20);
 		t.add(30);
 		t.add(40);
-		System.out.println(t);
-		System.out.println(t.first());
-		System.out.println(t.last());
-		System.out.println(t.higher(20));
-		System.out.println(t.lower(30));
-		System.out.println(t.ceiling(15));
-		System.out.println(t.floor(35));
-		System.out.println(t.pollFirst());;
-		System.out.println(t.pollLast());
-		System.out.println(t);
-		System.out.println(t.descendingSet());
+		System.out.println("T AFTER ADDING ELEMENTS: " +t);
+		System.out.println("FIRST ELEMENT: " +t.first());
+		System.out.println("LAST ELEMENT: " +t.last());
+		System.out.println("HIGHER ELEMENT: "+ t.higher(20));
+		System.out.println("LOWER ELEMENT: "+t.lower(30));
+		System.out.println("CEILING ELEMENT: " + t.ceiling(15));
+		System.out.println("FLOOR ELEMENT: " +t.floor(35));
+		System.out.println("POLLfIRST: "+ t.pollFirst());;
+		System.out.println("POLL LAST: "+t.pollLast());
+		System.out.println("T ELEMENTS: " + t);
+		System.out.println("T ELEMENTS IN REVERSE ORDER: " + t.descendingSet());
 		t.add(43);
 		t.add(64);
 		t.add(73);
 		t.add(74);
-		System.out.println(t);
-		System.out.println(t.subSet(30,73));
+		System.out.println("FINAL T ELEMENTS: " + t);
+		System.out.println("SUBSET OF THE T ELEMENTS: " +t.subSet(30,73));
 	}
 }
 
-[10, 20, 30]
-[20, 30]
-true
-2
-false
-[]
-[10, 20]
-[20, 30]
-[10, 20, 30]
-[10]
-[10, 20, 30, 40]
-10
-40
-30
-20
-20
-30
-10
-40
-[20, 30]
-[30, 20]
-[20, 30, 43, 64, 73, 74]
-[30, 43, 64]
+
+T ELEMENTS: [10, 20, 30]
+T ELEMENTS AFTER REMOVING 10:[20, 30]
+T CONTAINS 20 ? true
+SIZE OF T: 2
+T IS EMPTY OR NOR? false
+AFTER CLEAR: []
+T AFTER ADDING 10 ,20 : [10, 20]
+T2 ELEMENTS: [20, 30]
+AFTER ADDING T AND T2: [10, 20, 30]
+AFTER REMOVING T2 FROM T: [10]
+T AFTER ADDING ELEMENTS: [10, 20, 30, 40]
+FIRST ELEMENT: 10
+LAST ELEMENT: 40
+HIGHER ELEMENT: 30
+LOWER ELEMENT: 20
+CEILING ELEMENT: 20
+FLOOR ELEMENT: 30
+POLLfIRST: 10
+POLL LAST: 40
+T ELEMENTS: [20, 30]
+T ELEMENTS IN REVERSE ORDER: [30, 20]
+FINAL T ELEMENTS: [20, 30, 43, 64, 73, 74]
+SUBSET OF THE T ELEMENTS: [30, 43, 64]
