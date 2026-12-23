@@ -156,4 +156,46 @@ OUTPUT:
 123
 product of the unit digit : 6
 
+7. POWER OF THE NUMBER.
+
+import java.util.*;
+class Main
+{
+    static int power(int base , int power){
+        if(power==0)
+        return 1;
+        return base*(power(base,power-1));
+    }
+    
+	public static void main (String[] args)  {
+		Scanner sc = new Scanner(System.in);
+		int base = sc.nextInt();
+		int power = sc.nextInt();
+		System.out.print(power(base,power));
+	}
+}
+
+OUTPUT:
+
+2
+2
+4
+
+8.TO COUNT THE NUMBER OF DIGITS
+
+import java.util.*;
+class Main
+{
+    static int digit(int n){
+        int c=0;
+        return digit(n/10);
+        
+    }
+    
+	public static void main (String[] args)  {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		System.out.print("number of digits : " + digit(n));
+	}
+}
 
