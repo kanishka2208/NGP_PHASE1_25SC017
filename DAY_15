@@ -82,5 +82,103 @@ maximun of the array elements : 5
 
 3. EXCHANGING THE PLACES OF THE ELEMENTS WITH STARTING AND ENDING RANGE.
 
+import java.util.*;
+public class Main
+{
+    static int exchange(int a[] ,int s , int e)
+    {
+       if(s>=e)
+       return 0;
+      int temp = a[s];
+       a[s] = a[e];
+       a[e] = temp;
+       return exchange(a,s+1,e-1);
+    }
+	public static void main(String[] args) {
+	   Scanner sc = new Scanner(System.in);
+	   int n = sc.nextInt();
+	   int a[] = new int[n];
+	   for(int i=0 ; i<n ; i++){
+	       a[i] = sc.nextInt();
+	   }
+	   int s =0;
+	   int e = n-1;
+	   exchange(a,s,e);
+	   System.out.print("ELEMENTS AFTER SWPPING : ");
+	   for(int i : a){
+	       System.out.print(i + " ");
+	   }
+	}
+}
 
+OUTPUT:
 
+5
+1 2 3 4 5
+ELEMENTS AFTER SWPPING : 5 4 3 2 1 
+
+4. PRINTING CONSICUTIVE NUMBER OF ZEROS.
+
+import java.util.*;
+public class Main
+{
+    static int mcz(int a[] ,int n , int m , int fm)
+    {
+      if(n==a.length)
+      return fm;
+      if(a[n]==0){
+          m++;
+          if(m>fm)
+          fm=m;
+      }
+      else{
+          m=0;
+      }
+    return mcz(a,n+1,m,fm);
+     
+    }
+	public static void main(String[] args) {
+	   Scanner sc = new Scanner(System.in);
+	   int n = sc.nextInt();
+	   int a[] = new int[n];
+	   for(int i=0 ; i<n ; i++){
+	       a[i] = sc.nextInt();
+	   }
+	   System.out.print(mcz(a,0,0,0));
+	}
+}
+
+OUTPUT:
+
+5
+0 1 0 0 1
+2
+
+5. REVERSING THE STRING.
+
+import java.util.*;
+public class Main
+{
+    static int reverse(char a[] ,int s , int e)
+    {
+      if(s>=e)
+          return 0;
+          char temp = a[s];
+          a[s] = a[e];
+          a[e] = temp;
+      
+    return reverse(a,s+1,e-1);
+    }
+	public static void main(String[] args) {
+	   Scanner sc = new Scanner(System.in);
+	   String s = sc.nextLine();
+	   char a[] = s.toCharArray();
+	   reverse(a,0,s.length()-1);
+	   System.out.print(new String(a));
+	}
+}
+
+OUTPUT:
+
+java
+avaj
