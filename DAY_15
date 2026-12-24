@@ -1,1 +1,86 @@
+1. SUM OF THE ELEMENTS IN THE ARRAY.
+
+import java.util.*;
+public class Main
+{
+    static int sum(int a[] ,int  n){
+        if(n == 0)
+        return 0;
+        return a[n-1] + sum(a , n-1);
+    }
+	public static void main(String[] args) {
+	   Scanner sc = new Scanner(System.in);
+	   int n = sc.nextInt();
+	   int a[] = new int[n];
+	   for(int i=0 ; i<n ; i++){
+	       a[i] = sc.nextInt();
+	   }
+	   System.out.print("sum of the array elements : " + sum(a , n));
+	}
+}
+
+OUTPUT:
+
+4
+10 20 30 40
+sum of the array elements : 100
+
+Recursive Array Sum — Dry Run Table						
+						
+Sample Input			Array Indexing			
+n	4		a[0]	a[1]	a[2]	a[3]
+Array Elements	{10, 20, 30, 40}		10	20	30	40
+						
+1. Recursive Calls Trace						
+Step	Function Call	Condition (n == 0)	Value of a[n - 1]	Expression Returned / Next Call	Returned Value (on unwind)	
+1	sum(a, 4)	4 == 0 (False)	a[3] = 40	40 + sum(a, 3)	100	
+2	sum(a, 3)	3 == 0 (False)	a[2] = 30	30 + sum(a, 2)	60	
+3	sum(a, 2)	2 == 0 (False)	a[1] = 20	20 + sum(a, 1)	30	
+4	sum(a, 1)	1 == 0 (False)	a[0] = 10	10 + sum(a, 0)	10	
+5	sum(a, 0)	0 == 0 (True)	—	Base case: return 0	0	
+Final Output (printed in main)					100	
+						
+2. Stack Unwinding Order (Bottom to Top)						
+1	sum(a, 0) returns 0 (base case)					
+2	sum(a, 1) computes 10 + 0 = 10					
+3	sum(a, 2) computes 20 + 10 = 30					
+4	sum(a, 3) computes 30 + 30 = 60					
+5	sum(a, 4) computes 40 + 60 = 100					
+
+
+2. MAXIMUM OF THE ARRAY ELEMENT
+
+import java.util.*;
+public class Main
+{
+    static int max(int a[] ,int  n){
+        if(n == 1){
+            return a[0];
+        }
+        int res = max(a,n-1);
+        if(a[n-1]>res)
+        return a[n-1];
+        return res;
+        
+    }
+	public static void main(String[] args) {
+	   Scanner sc = new Scanner(System.in);
+	   int n = sc.nextInt();
+	   int a[] = new int[n];
+	   for(int i=0 ; i<n ; i++){
+	       a[i] = sc.nextInt();
+	   }
+	   System.out.print("maximun of the array elements : " + max(a , n));
+	}
+}
+
+OUTPUT:
+
+5
+1 2 3 4 5
+maximun of the array elements : 5
+
+3. EXCHANGING THE PLACES OF THE ELEMENTS WITH STARTING AND ENDING RANGE.
+
+
 
