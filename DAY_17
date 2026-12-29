@@ -1,1 +1,68 @@
+1. INSERT AT BIGINING IN SINGLY LINKED LIST.
 
+import java.util.*;
+class Node{
+    int data ;
+    Node next;
+    Node(int data){
+        this.data = data;
+        this.next= null;
+    }
+}
+public class Main
+{
+    Node head, temp;
+    void insert(int data){
+        Node n = new Node(data);
+        if(head == null){
+            head = n;
+            temp = n;
+        }
+        else{
+            temp.next = n;
+            temp = n;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("list is empty");
+        }
+        else{
+            temp = head;
+            while(temp != null){
+                System.out.print(temp.data + " ");
+                temp = temp.next;
+            }
+        }
+    }
+    void IAP(int ele){
+        Node n = new Node(ele);
+        if(head == null){
+            head = n;
+            temp = n;
+        }
+        else{
+            n.next = head;
+            head = n;
+            temp = n;
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Main m = new Main();
+		int data = sc.nextInt();
+		while(data!=-1){
+		  m.insert(data);
+		  data = sc.nextInt();
+		}
+		int ele = sc.nextInt();
+		m.IAP(ele);
+		m.display();
+	}
+}
+
+OUTPUT:
+
+1 2 3 4 5 -1
+23
+23 1 2 3 4 5 
