@@ -208,7 +208,7 @@ public class Main
         n.next = temp.next;
         n.prev = temp;
         temp.next = n;
-        temp.next.prev = n;
+        n.next.prev = n;
         if(n.next==null){
             temp=n;
         }
